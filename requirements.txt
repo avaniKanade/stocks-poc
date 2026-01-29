@@ -1,0 +1,5 @@
+# Optional: official Ollama client. query_ollama uses stdlib only.
+# ollama>=0.3.0
+
+yfinance>=0.2.0
+flask>=3.0.0

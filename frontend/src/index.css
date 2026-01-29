@@ -1,0 +1,35 @@
+:root {
+  --bg: #0c0a09;
+  --bg-card: #1c1917;
+  --border: #292524;
+  --muted: #78716c;
+  --text: #e7e5e4;
+  --text-bright: #fafaf9;
+  --accent: #f59e0b;
+  --accent-dim: #d97706;
+  --green: #22c55e;
+  --red: #ef4444;
+  --radius: 10px;
+  --font-sans: 'DM Sans', system-ui, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html, body, #root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--font-sans);
+  background: var(--bg);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+}
+
+.mono {
+  font-family: var(--font-mono);
+}
